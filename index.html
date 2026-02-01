@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PETWORKS | O Super Centro Veterinário</title>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-flex">
+            <a href="#" class="logo">PET<span class="highlight">WORKS</span>.</a>
+            
+            <nav class="nav-menu desktop-only">
+                <a href="#services">Serviços</a>
+                <a href="#team">Equipa</a>
+                <a href="#shop">Loja</a>
+                <a href="#faq">Ajuda</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="cart-btn" onclick="toggleCart()">
+                    <i class="fas fa-shopping-basket"></i>
+                    <span id="cart-badge">0</span>
+                </div>
+                <button class="btn-cta desktop-only" onclick="openBooking()">AGENDAR</button>
+                <button class="hamburger mobile-only" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-nav" id="mobile-nav">
+        <button class="close-nav" onclick="toggleMobileMenu()">X</button>
+        <a href="#services" onclick="toggleMobileMenu()">Serviços</a>
+        <a href="#team" onclick="toggleMobileMenu()">Equipa</a>
+        <a href="#shop" onclick="toggleMobileMenu()">Loja</a>
+        <a href="#faq" onclick="toggleMobileMenu()">Ajuda</a>
+        <button class="btn-cta full" onclick="openBooking(); toggleMobileMenu()">AGENDAR AGORA</button>
+    </div>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="badge-pill">🚀 Aberto 7 dias por semana</div>
+                <h1>O TEU PET<br>EM BOAS MÃOS.</h1>
+                <p>Clínica veterinária de ponta, estética animal e a melhor pet shop da cidade. Tudo num só lugar.</p>
+                
+                <div class="hero-btns">
+                    <button class="btn-cta big" onclick="openBooking()">MARCAR VET / BANHO</button>
+                    <button class="btn-outline big" onclick="scrollToId('shop')">VER PRODUTOS</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1599443015574-be5fe8a05783?q=80&w=1000&auto=format&fit=crop" alt="Cão no banho">
+                <div class="floating-alert">
+                    <span>📞 Urgência 24h</span>
+                    <strong>21 000 0000</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-bar">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <h3>+10 Anos</h3>
+                <p>De História</p>
+            </div>
+            <div class="stat-item">
+                <h3>+5.000</h3>
+                <p>Pets Atendidos</p>
+            </div>
+            <div class="stat-item">
+                <h3>4.9/5</h3>
+                <p>Avaliação Google</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section bg-yellow">
+        <div class="container">
+            <h2 class="section-title">O QUE FAZEMOS</h2>
+            <div class="grid-3">
+                <div class="card service-card">
+                    <div class="icon-box"><i class="fas fa-shower"></i></div>
+                    <h3>Banho & Tosa</h3>
+                    <p>Estética completa com produtos hipoalergênicos e profissionais carinhosos.</p>
+                    <button class="btn-link" onclick="openBooking('Banho')">Agendar →</button>
+                </div>
+                <div class="card service-card">
+                    <div class="icon-box"><i class="fas fa-stethoscope"></i></div>
+                    <h3>Veterinário</h3>
+                    <p>Consultas, vacinas, cirurgias e exames laboratoriais na hora.</p>
+                    <button class="btn-link" onclick="openBooking('Consulta')">Agendar →</button>
+                </div>
+                <div class="card service-card">
+                    <div class="icon-box"><i class="fas fa-bed"></i></div>
+                    <h3>Hotel Pet</h3>
+                    <p>Vai viajar? Deixa o teu amigo connosco. Diversão e segurança 24h.</p>
+                    <button class="btn-link" onclick="openBooking('Hotel')">Reservar →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="section">
+        <div class="container">
+            <h2 class="section-title">QUEM CUIDA DELES</h2>
+            <div class="grid-4">
+                <div class="card team-card">
+                    <div class="team-img" style="background-image: url('https://randomuser.api.portraits.med/women/44.jpg')"></div>
+                    <h4>Dra. Ana Silva</h4>
+                    <span>Diretora Clínica</span>
+                </div>
+                <div class="card team-card">
+                    <div class="team-img" style="background-image: url('https://randomuser.api.portraits.med/men/32.jpg')"></div>
+                    <h4>Dr. Pedro Santos</h4>
+                    <span>Cirurgião</span>
+                </div>
+                <div class="card team-card">
+                    <div class="team-img" style="background-image: url('https://randomuser.api.portraits.med/women/68.jpg')"></div>
+                    <h4>Mariana Costa</h4>
+                    <span>Esteticista Senior</span>
+                </div>
+                <div class="card team-card">
+                    <div class="team-img" style="background-image: url('https://randomuser.api.portraits.med/men/85.jpg')"></div>
+                    <h4>João Pereira</h4>
+                    <span>Comportamentalista</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shop" class="section bg-light">
+        <div class="container">
+            <div class="shop-header">
+                <h2 class="section-title">PET SHOP</h2>
+                <div class="tabs">
+                    <button class="tab active" onclick="filterShop('all')">Tudo</button>
+                    <button class="tab" onclick="filterShop('food')">Rações</button>
+                    <button class="tab" onclick="filterShop('pharmacy')">Farmácia</button>
+                </div>
+            </div>
+
+            <div id="products-grid" class="grid-4 products-container">
+                </div>
+            
+            <div class="center-btn">
+                <button class="btn-cta big">VER LOJA COMPLETA</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">DICAS DO VET</h2>
+            <div class="grid-3">
+                <article class="card blog-card">
+                    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=500" alt="Blog 1">
+                    <div class="blog-content">
+                        <small>Saúde</small>
+                        <h4>A importância da vacinação anual</h4>
+                        <a href="#">Ler mais</a>
+                    </div>
+                </article>
+                <article class="card blog-card">
+                    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=500" alt="Blog 2">
+                    <div class="blog-content">
+                        <small>Nutrição</small>
+                        <h4>Ração seca ou húmida: Qual escolher?</h4>
+                        <a href="#">Ler mais</a>
+                    </div>
+                </article>
+                <article class="card blog-card">
+                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=500" alt="Blog 3">
+                    <div class="blog-content">
+                        <small>Comportamento</small>
+                        <h4>Como reduzir a ansiedade do seu gato</h4>
+                        <a href="#">Ler mais</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="section bg-yellow">
+        <div class="container">
+            <h2 class="section-title">DÚVIDAS FREQUENTES</h2>
+            <div class="accordion">
+                <div class="acc-item">
+                    <button class="acc-btn">Aceitam seguro pet?</button>
+                    <div class="acc-content"><p>Sim! Trabalhamos com todas as principais seguradoras do mercado.</p></div>
+                </div>
+                <div class="acc-item">
+                    <button class="acc-btn">Fazem atendimento ao domicílio?</button>
+                    <div class="acc-content"><p>Sim, temos uma equipa móvel para vacinas e consultas básicas.</p></div>
+                </div>
+                <div class="acc-item">
+                    <button class="acc-btn">Qual o horário de funcionamento?</button>
+                    <div class="acc-content"><p>A loja e clínica funcionam das 08h às 20h. Urgências 24h por telefone.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="col">
+                <h3>PETWORKS.</h3>
+                <p>O centro de bem-estar mais completo da cidade.</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="col">
+                <h4>Links Rápidos</h4>
+                <a href="#services">Serviços</a>
+                <a href="#team">Equipa</a>
+                <a href="#shop">Loja Online</a>
+            </div>
+            <div class="col">
+                <h4>Contacto</h4>
+                <p>Rua dos Animais, 123 - Lisboa</p>
+                <p><strong>21 000 0000</strong></p>
+                <p>ola@petworks.com</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Petworks. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <div id="overlay" class="overlay" onclick="closeAllModals()"></div>
+
+    <div id="booking-modal" class="modal">
+        <div class="modal-header">
+            <h3>📅 AGENDAR</h3>
+            <button onclick="closeBooking()">X</button>
+        </div>
+        <form onsubmit="event.preventDefault(); alert('Pedido Enviado!'); closeBooking();">
+            <input type="text" placeholder="Teu Nome" required>
+            <input type="text" placeholder="Nome do Pet" required>
+            <select id="service-select">
+                <option>Banho & Tosa</option>
+                <option>Consulta Veterinária</option>
+                <option>Vacinação</option>
+            </select>
+            <button type="submit" class="btn-cta full">CONFIRMAR</button>
+        </form>
+    </div>
+
+    <div id="cart-sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <h3>CARRINHO</h3>
+            <button onclick="toggleCart()">X</button>
+        </div>
+        <div id="cart-items" class="sidebar-content"></div>
+        <div class="sidebar-footer">
+            <div class="total">Total: <span id="cart-total">0.00€</span></div>
+            <button class="btn-cta full" onclick="alert('Checkout!')">FINALIZAR</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
